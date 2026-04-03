@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardscape Design and Build in Pittsburgh | Stockman Lawnscape</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --green-dark: #2d5016;
+            --green-mid: #3a6b1e;
+            --green-light: #4a8c2a;
+            --green-accent: #5ba832;
+            --gold: #c8a84e;
+            --gold-light: #d4b965;
+            --charcoal: #2a2a2a;
+            --dark-gray: #3d3d3d;
+            --medium-gray: #666;
+            --light-gray: #f5f5f3;
+            --white: #ffffff;
+            --warm-white: #faf9f6;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--charcoal);
+            line-height: 1.7;
+            background: var(--white);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.2;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* ===== TOP BAR ===== */
+        .top-bar {
+            background: var(--green-dark);
+            color: var(--white);
+            text-align: center;
+            padding: 10px 20px;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+        .top-bar a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* ===== NAV ===== */
+        .nav {
+            background: var(--white);
+            border-bottom: 3px solid var(--green-accent);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+        .nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 22px;
+            color: var(--green-dark);
+        }
+        .nav-logo span { color: var(--green-accent); }
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 13px;
+            color: var(--charcoal);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .nav-links a:hover { color: var(--green-accent); }
+        .nav-phone {
+            background: var(--green-accent);
+            color: var(--white) !important;
+            padding: 10px 20px;
+            border-radius: 4px;
+            font-size: 14px !important;
+        }
+        .nav-phone:hover { background: var(--green-dark) !important; color: var(--white) !important; }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(135deg, rgba(45,80,22,0.88) 0%, rgba(42,42,42,0.78) 100%),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23555" width="1200" height="600"/><text x="600" y="300" text-anchor="middle" fill="%23777" font-size="24">Hero Image: Completed Hardscaping Project</text></svg>');
+            background-size: cover;
+            background-position: center;
+            min-height: 520px;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            gap: 50px;
+            align-items: center;
+            padding: 60px 0;
+        }
+        .hero-content {
+            color: var(--white);
+        }
+        .hero h1 {
+            font-size: 44px;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            letter-spacing: -0.5px;
+        }
+        .hero h1 span { color: var(--gold); }
+        .hero-sub {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: var(--gold-light);
+        }
+        .hero p {
+            font-size: 15px;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            opacity: 0.95;
+        }
+        .hero-btns {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            display: inline-block;
+            background: var(--gold);
+            color: var(--charcoal);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        .btn-primary:hover {
+            background: var(--gold-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: var(--white);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 4px;
+            border: 2px solid var(--white);
+            transition: all 0.3s;
+        }
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        /* ===== HERO FORM ===== */
+        .hero-form {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 35px 30px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+        }
+        .hero-form h3 {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--green-dark);
+            text-align: center;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .form-group {
+            margin-bottom: 16px;
+        }
+        .form-group label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--dark-gray);
+            margin-bottom: 5px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #d0d0d0;
+            border-radius: 4px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14px;
+            color: var(--charcoal);
+            transition: border-color 0.2s;
+            background: #fafafa;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--green-accent);
+            background: var(--white);
+        }
+        .form-group textarea {
+            height: 80px;
+            resize: vertical;
+        }
+        .form-submit {
+            width: 100%;
+            padding: 14px;
+            background: var(--green-accent);
+            color: var(--white);
+            border: none;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 5px;
+        }
+        .form-submit:hover {
+            background: var(--green-dark);
+        }
+        .form-note {
+            text-align: center;
+            font-size: 12px;
+            color: var(--medium-gray);
+            margin-top: 10px;
+        }
+
+        /* ===== WARRANTY BAR ===== */
+        .warranty-bar {
+            background: linear-gradient(135deg, var(--charcoal) 0%, var(--dark-gray) 100%);
+            padding: 0;
+            overflow: hidden;
+            position: relative;
+        }
+        .warranty-inner {
+            display: flex;
+            align-items: stretch;
+            min-height: 120px;
+        }
+        .warranty-badge {
+            background: var(--gold);
+            color: var(--charcoal);
+            padding: 30px 50px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-shrink: 0;
+            position: relative;
+            animation: badgePulse 3s ease-in-out infinite;
+        }
+        @keyframes badgePulse {
+            0%, 100% { box-shadow: inset 0 0 0 0 rgba(255,255,255,0); }
+            50% { box-shadow: inset 0 0 30px rgba(255,255,255,0.15); }
+        }
+        .warranty-badge::after {
+            content: '';
+            position: absolute;
+            right: -30px;
+            top: 0;
+            bottom: 0;
+            width: 60px;
+            background: var(--gold);
+            transform: skewX(-15deg);
+        }
+        .warranty-icon {
+            width: 60px;
+            height: 60px;
+            border: 3px solid var(--charcoal);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: 800;
+            font-family: 'Montserrat', sans-serif;
+            flex-shrink: 0;
+            animation: iconScale 4s ease-in-out infinite;
+        }
+        @keyframes iconScale {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        .warranty-badge-text {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .warranty-badge-text .years {
+            font-size: 32px;
+            font-weight: 900;
+            display: block;
+            line-height: 1;
+        }
+        .warranty-badge-text .label {
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .warranty-details {
+            padding: 25px 50px 25px 60px;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+        .warranty-details h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 6px;
+            color: var(--gold-light);
+        }
+        .warranty-details p {
+            font-size: 14px;
+            opacity: 0.9;
+            line-height: 1.6;
+            font-style: italic;
+        }
+        .warranty-features {
+            display: flex;
+            gap: 30px;
+            margin-top: 12px;
+        }
+        .warranty-feature {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--gold-light);
+            opacity: 0;
+            animation: featureFadeIn 0.6s ease-out forwards;
+        }
+        .warranty-feature:nth-child(1) { animation-delay: 0.3s; }
+        .warranty-feature:nth-child(2) { animation-delay: 0.6s; }
+        .warranty-feature:nth-child(3) { animation-delay: 0.9s; }
+        @keyframes featureFadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .check-icon {
+            width: 20px;
+            height: 20px;
+            background: var(--green-accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 11px;
+            flex-shrink: 0;
+        }
+
+        /* ===== SECTIONS ===== */
+        section { padding: 70px 0; }
+        section:nth-child(even) { background: var(--light-gray); }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-header h2 {
+            font-size: 34px;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--green-dark);
+            margin-bottom: 10px;
+        }
+        .section-header .accent-line {
+            width: 60px;
+            height: 4px;
+            background: var(--gold);
+            margin: 15px auto;
+        }
+        .section-header p {
+            font-size: 16px;
+            color: var(--medium-gray);
+            max-width: 650px;
+            margin: 0 auto;
+        }
+
+        /* ===== INTRO ===== */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+        .intro-text p {
+            margin-bottom: 20px;
+            font-size: 16px;
+            color: var(--dark-gray);
+        }
+        .quote-block {
+            background: var(--warm-white);
+            border-left: 4px solid var(--gold);
+            padding: 25px 30px;
+            margin: 25px 0;
+            position: relative;
+        }
+        .quote-block::before {
+            content: '\201C';
+            font-size: 60px;
+            color: var(--gold);
+            position: absolute;
+            top: -10px;
+            left: 15px;
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        .quote-block p {
+            font-style: italic;
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--dark-gray);
+            padding-left: 10px;
+        }
+        .quote-block .attribution {
+            font-style: normal;
+            font-weight: 600;
+            font-size: 13px;
+            color: var(--green-dark);
+            margin-top: 10px;
+            padding-left: 10px;
+        }
+        .intro-image-placeholder {
+            background: #ddd;
+            height: 400px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            font-size: 14px;
+            text-align: center;
+        }
+
+        /* ===== SERVICES GRID ===== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .service-card {
+            background: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+        }
+        .service-card-img {
+            height: 200px;
+            background: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            color: #777;
+        }
+        .service-card-body {
+            padding: 25px;
+        }
+        .service-card-body h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--green-dark);
+            margin-bottom: 10px;
+        }
+        .service-card-body p {
+            font-size: 14px;
+            color: var(--medium-gray);
+            margin-bottom: 15px;
+        }
+        .service-link {
+            color: var(--green-accent);
+            font-weight: 600;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: gap 0.2s;
+        }
+        .service-link:hover { gap: 10px; }
+
+        /* ===== MATERIALS ===== */
+        .materials-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+        .material-card { text-align: center; }
+        .material-swatch {
+            width: 100%;
+            aspect-ratio: 1;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border: 3px solid transparent;
+            transition: border-color 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            color: #999;
+        }
+        .material-swatch-1 { background: #b8a58c; }
+        .material-swatch-2 { background: #8c8c8c; }
+        .material-swatch-3 { background: #a39283; }
+        .material-swatch-4 { background: #7a8b7a; }
+        .material-card:hover .material-swatch { border-color: var(--gold); }
+        .material-card h4 {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--charcoal);
+            margin-bottom: 5px;
+        }
+        .material-card p {
+            font-size: 13px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== PROCESS ===== */
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            position: relative;
+        }
+        .process-steps::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 12.5%;
+            right: 12.5%;
+            height: 3px;
+            background: var(--gold);
+            z-index: 0;
+        }
+        .process-step {
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: var(--green-dark);
+            color: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 28px;
+            font-weight: 800;
+            margin: 0 auto 20px;
+            border: 4px solid var(--gold);
+        }
+        .process-step h3 {
+            font-size: 16px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--green-dark);
+            margin-bottom: 10px;
+        }
+        .process-step p {
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== TWO COL ===== */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        /* ===== EXPERTISE LIST ===== */
+        .expertise-list {
+            list-style: none;
+            padding: 0;
+        }
+        .expertise-list li {
+            padding: 15px 0 15px 40px;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            font-size: 15px;
+        }
+        .expertise-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 20px;
+            width: 24px;
+            height: 24px;
+            background: var(--green-accent);
+            border-radius: 50%;
+        }
+        .expertise-list li strong { color: var(--green-dark); }
+
+        /* ===== MISTAKES ===== */
+        .mistakes-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+        .mistake-card {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 30px;
+            border-left: 4px solid #c0392b;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+        .mistake-card h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #c0392b;
+            margin-bottom: 10px;
+        }
+        .mistake-card p {
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== ROI ===== */
+        .roi-section {
+            background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 100%);
+            color: var(--white);
+        }
+        .roi-section .section-header h2 { color: var(--white); }
+        .roi-section .section-header p { color: rgba(255,255,255,0.8); }
+        .roi-content {
+            max-width: 850px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .roi-text p {
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+        .roi-quote-box {
+            background: rgba(255,255,255,0.08);
+            border-left: 4px solid var(--gold);
+            padding: 30px;
+            border-radius: 0 8px 8px 0;
+        }
+        .roi-quote-box blockquote {
+            font-size: 17px;
+            font-style: italic;
+            line-height: 1.8;
+            margin-bottom: 12px;
+        }
+        .roi-quote-box .attribution {
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* ===== MAINTENANCE ===== */
+        .maintenance-items {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        .maintenance-item {
+            background: var(--white);
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+        }
+        .maintenance-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--green-accent);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+        }
+        .maintenance-item h4 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--green-dark);
+            margin-bottom: 8px;
+        }
+        .maintenance-item p {
+            font-size: 14px;
+            color: var(--medium-gray);
+        }
+
+        /* ===== CREDENTIALS BAR ===== */
+        .credentials {
+            background: var(--charcoal);
+            padding: 40px 0;
+        }
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .credential { color: var(--white); }
+        .credential .number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 36px;
+            font-weight: 800;
+            color: var(--gold);
+            display: block;
+        }
+        .credential .label {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            opacity: 0.8;
+        }
+
+        /* ===== FAQ ===== */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            border-bottom: 1px solid #e0e0e0;
+            padding: 25px 0;
+        }
+        .faq-item h3 {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--green-dark);
+            margin-bottom: 12px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-item h3::after {
+            content: '+';
+            font-size: 24px;
+            color: var(--gold);
+            font-weight: 300;
+        }
+        .faq-item p {
+            font-size: 15px;
+            color: var(--medium-gray);
+            line-height: 1.7;
+        }
+
+        /* ===== CTA ===== */
+        .cta-section {
+            background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 50%, var(--green-accent) 100%);
+            text-align: center;
+            padding: 80px 0;
+        }
+        .cta-section h2 {
+            color: var(--white);
+            font-size: 36px;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+        .cta-section p {
+            color: rgba(255,255,255,0.9);
+            font-size: 17px;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+        .cta-section .btn-primary {
+            font-size: 16px;
+            padding: 18px 50px;
+        }
+        .cta-phone {
+            color: var(--gold-light);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            margin-top: 20px;
+            display: block;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--charcoal);
+            color: rgba(255,255,255,0.7);
+            padding: 50px 0 30px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 30px;
+        }
+        .footer h4 {
+            color: var(--white);
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+        }
+        .footer p { font-size: 14px; line-height: 1.8; }
+        .footer ul { list-style: none; }
+        .footer li { margin: 6px 0; }
+        .footer a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.2s;
+        }
+        .footer a:hover { color: var(--gold); }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        /* ===== DESIGN NOTES ===== */
+        .design-note {
+            background: #fff3cd;
+            border: 2px dashed #ffc107;
+            padding: 12px 18px;
+            margin: 10px 0;
+            font-size: 13px;
+            color: #856404;
+            border-radius: 4px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    Get custom patios, retaining walls, and outdoor living spaces from Team Stockman &mdash; <a href="#">Book Today</a>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+    <div class="container">
+        <div class="nav-logo">STOCKMAN <span>LAWNSCAPE</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Hardscaping</a></li>
+            <li><a href="#">Landscaping</a></li>
+            <li><a href="#">Maintenance</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="tel:4128229510" class="nav-phone">412-822-9510</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO WITH FORM -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <div class="hero-sub">Pittsburgh's Trusted Hardscaping Experts</div>
+                <h1>Hardscape Design <span>&amp;</span> Build in Pittsburgh</h1>
+                <p>Stockman Lawnscape is Pittsburgh's trusted hardscaping company, delivering high-quality retaining walls, paver patios, outdoor living spaces, and more to homeowners across the region. With nearly 30 years of experience working in Pittsburgh's hilly terrain and freeze-thaw climate, our team understands what it takes to build hardscaping that looks great and lasts for decades.</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn-primary">Request Quote</a>
+                    <a href="tel:4127937100" class="btn-secondary">412-793-7100</a>
+                </div>
+            </div>
+            <div class="hero-form">
+                <h3>Contact Stockman Lawnscape Today</h3>
+                <div class="form-group">
+                    <label>First Name *</label>
+                    <input type="text" placeholder="First Name">
+                </div>
+                <div class="form-group">
+                    <label>Last Name *</label>
+                    <input type="text" placeholder="Last Name">
+                </div>
+                <div class="form-group">
+                    <label>Email *</label>
+                    <input type="email" placeholder="email@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="(412) 000-0000">
+                </div>
+                <div class="form-group">
+                    <label>How Can We Help? *</label>
+                    <textarea placeholder="Tell us about your project..."></textarea>
+                </div>
+                <button class="form-submit">Submit</button>
+                <p class="form-note">We'll respond within 15 minutes during business hours.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="design-note container" style="margin-top:10px;">
+    IMPLEMENTATION NOTE: The form in production will be the HubSpot embedded form (portalId: 47342315, formId: 3c07ccc1-d9c7-4acf-8498-faa25bb60f4c) matching the landscape design page. This mockup shows the visual layout.
+</div>
+
+<!-- WARRANTY BAR -->
+<div class="warranty-bar">
+    <div class="warranty-inner">
+        <div class="warranty-badge">
+            <div class="warranty-icon">5</div>
+            <div class="warranty-badge-text">
+                <span class="years">5-Year</span>
+                <span class="label">Craftsmanship Warranty</span>
+            </div>
+        </div>
+        <div class="warranty-details">
+            <div>
+                <h3>Every Project. Guaranteed. Transferable.</h3>
+                <p>&ldquo;We want Pittsburgh homeowners to trust that their hardscaping project is built to last. That's why we offer a 5-year craftsmanship warranty on every project &mdash; and it's fully transferable, so if you sell your home, that warranty rolls over to the next homeowner.&rdquo;</p>
+                <div class="warranty-features">
+                    <div class="warranty-feature">
+                        <span class="check-icon">&#10003;</span>
+                        5-Year Craftsmanship Guarantee
+                    </div>
+                    <div class="warranty-feature">
+                        <span class="check-icon">&#10003;</span>
+                        Fully Transferable
+                    </div>
+                    <div class="warranty-feature">
+                        <span class="check-icon">&#10003;</span>
+                        Financing Available
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- INTRO SECTION -->
+<section>
+    <div class="container">
+        <div class="intro-grid">
+            <div class="intro-text">
+                <h2 style="font-size:28px; color:var(--green-dark); margin-bottom:20px;">Our Pittsburgh Hardscaping Contractors Turn Your Outdoor Vision into Reality</h2>
+                <p>A well-designed hardscaping project does more than improve your property &mdash; it gives you a space to relax, entertain, and make memories with your family for years to come. Our team of highly skilled project managers and installers brings high-quality workmanship and attention to detail to every project, whether it's a retaining wall, paver patio, or a complete outdoor living space.</p>
+                <p>Pittsburgh's terrain and climate present unique challenges that require experienced planning. The drainage has to be done properly, and you have to know the terrain &mdash; how tall walls need to be, the pitch for a patio away from the house or away from the bottom of a hill. Our hardscape design team accounts for all of this from the very first consultation, so your investment is protected against the elements from day one.</p>
+                <p>Water is the enemy to everything on the hardscaping side &mdash; standing water, sitting water, drainage from a hill. That's why every project we build includes a comprehensive drainage plan tailored to your property's specific grade and conditions.</p>
+            </div>
+            <div class="intro-image-placeholder">
+                [Project Photo:<br>Completed hardscape<br>showing retaining wall<br>and patio together]
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CREDENTIALS BAR -->
+<div class="credentials">
+    <div class="container">
+        <div class="credentials-grid">
+            <div class="credential">
+                <span class="number">30+</span>
+                <span class="label">Years in Business</span>
+            </div>
+            <div class="credential">
+                <span class="number">850+</span>
+                <span class="label">Yearly Installations</span>
+            </div>
+            <div class="credential">
+                <span class="number">4.5</span>
+                <span class="label">Star Google Rating</span>
+            </div>
+            <div class="credential">
+                <span class="number">5</span>
+                <span class="label">Year Warranty</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SERVICES -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Pittsburgh Hardscaping Services</h2>
+            <div class="accent-line"></div>
+            <p>As a full-service hardscaping company, we offer a complete range of hardscape design and installation services for Pittsburgh homeowners.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-card-img">[Retaining Wall Photo]</div>
+                <div class="service-card-body">
+                    <h3>Retaining Walls</h3>
+                    <p>Retaining walls are built out of necessity &mdash; to hold up hillsides, combat terrain, and manage where the water goes. We handle complete permitting and engineering for walls over four feet.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-img">[Paver Patio Photo]</div>
+                <div class="service-card-body">
+                    <h3>Paver Patios</h3>
+                    <p>If you like entertaining guests, or just sitting outside for dinner, an outdoor paver patio is perfect for your family. Not only will you increase the value of your property, but you will also have a place to relax and make memories.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-img">[Outdoor Living Photo]</div>
+                <div class="service-card-body">
+                    <h3>Outdoor Living Spaces</h3>
+                    <p>An outdoor living space provides an opportunity to make memories with your family and friends. We custom-design and build outdoor kitchens, fire pits, fireplaces, and pergolas that function as a true extension of your home.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-img">[Concrete Photo]</div>
+                <div class="service-card-body">
+                    <h3>Concrete Installation</h3>
+                    <p>Driveways, sidewalks, patios, and steps installed with specialized expertise in Pittsburgh's hilly terrain. Proper drainage and protective sealants ensure your investment lasts.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-img">[Pool Surround Photo]</div>
+                <div class="service-card-body">
+                    <h3>Pool Surrounds</h3>
+                    <p>A wide variety of slip-resistant material options for pool surrounds, designed for safety and style. We bring material samples to your home so you can see and feel the options before your project begins.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+            </div>
+            <div class="service-card">
+                <div class="service-card-img">[Walkway Photo]</div>
+                <div class="service-card-body">
+                    <h3>Walkways &amp; Driveways</h3>
+                    <p>Paver walkways are a nice feature leading up to your front door and really make a difference in your curb appeal. Paver driveways stand up to Pittsburgh's weather year after year.</p>
+                    <a href="#" class="service-link">Learn More &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HARDSCAPING VS SOFTSCAPING -->
+<section>
+    <div class="container">
+        <div class="two-col">
+            <div>
+                <h2 style="font-size:28px; color:var(--green-dark); margin-bottom:20px;">Hardscaping &amp; Softscaping: The Complete Picture</h2>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">The easiest way to think about it: if you touch something, is it hard or soft? Hardscape is any sort of concrete surface, retaining wall, pavers &mdash; it's more construction driven. Softscape is more plant driven &mdash; installing different shrubs, trees, new sod, a new lawn.</p>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">The plants will soften up any sharp edges, any corners, any hard surfaces, while hardscape gives you areas that you're going to be able to utilize, stand on, and hold up hillsides. We pair our hardscaping with professional softscaping to create a finished look that blends naturally with your property.</p>
+            </div>
+            <div class="intro-image-placeholder" style="height:350px;">
+                [Photo: Hardscape with<br>softscape plantings<br>blending together]
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MATERIALS -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Premium Materials for Your Pittsburgh Hardscape</h2>
+            <div class="accent-line"></div>
+        </div>
+        <div class="two-col" style="margin-bottom:40px;">
+            <div>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">Choosing the right materials is one of the most important decisions in any hardscaping project. Our team offers professional recommendations based on what makes the most sense from a visual aspect &mdash; because your hardscaping has to function, but you also have to look at it and enjoy it every day. We make sure our recommendations complement your siding, roofline, and overall home style so everything looks natural and ties together.</p>
+                <p style="font-size:15px; color:var(--dark-gray);">That natural look could be pre-manufactured pavers, or it could be a natural stone boulder wall that fits in with the way your property looks. We provide our professional opinion, then bring small samples so you can see them and touch them and feel them in real life &mdash; not just on a page.</p>
+            </div>
+            <div>
+                <div class="quote-block" style="margin-top:0;">
+                    <p>Material styles go through phases in terms of what's trending. Whether your home is farmhouse or more contemporary and modern, we make sure the materials match up with your home's style.</p>
+                    <div class="attribution">&mdash; Nathan Stockman, President</div>
+                </div>
+            </div>
+        </div>
+        <div class="design-note">AWAITING CLIENT: Nathan will provide images and names of 3-4 most popular materials currently trending.</div>
+        <div class="materials-grid">
+            <div class="material-card">
+                <div class="material-swatch material-swatch-1">[Client Photo]</div>
+                <h4>[Material Name 1]</h4>
+                <p>Style &amp; application description</p>
+            </div>
+            <div class="material-card">
+                <div class="material-swatch material-swatch-2">[Client Photo]</div>
+                <h4>[Material Name 2]</h4>
+                <p>Style &amp; application description</p>
+            </div>
+            <div class="material-card">
+                <div class="material-swatch material-swatch-3">[Client Photo]</div>
+                <h4>[Material Name 3]</h4>
+                <p>Style &amp; application description</p>
+            </div>
+            <div class="material-card">
+                <div class="material-swatch material-swatch-4">[Client Photo]</div>
+                <h4>[Material Name 4]</h4>
+                <p>Style &amp; application description</p>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:20px; font-size:14px; color:var(--medium-gray);">Material Partners: Lampus &bull; Unilock &bull; Techo Bloc &bull; EP Henry &bull; Cambridge</p>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Hardscaping Project Process</h2>
+            <div class="accent-line"></div>
+            <p>From your first call to the final walkthrough, here's what to expect when you work with our team.</p>
+        </div>
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h3>Consultation &amp; Design</h3>
+                <p>Your dedicated project manager will reach out, set up a convenient appointment, and meet with you to listen to your needs and provide professional recommendations. If needed, we'll create a 3D design featuring your actual home.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h3>Pre-Project Walkthrough</h3>
+                <p>Before installation, your project manager, salesperson, and operations manager walk through the plan with you on-site. Everyone confirms color, style, materials, and the full installation plan.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h3>Expert Installation</h3>
+                <p>A group text keeps you updated with real-time progress throughout the project. Our crews follow all ICPI and NCMA specifications on every installation.</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h3>Final Walkthrough</h3>
+                <p>The same team meets on-site to make sure you're satisfied with the end result. You receive warranty documentation, care instructions, and a follow-up six months later.</p>
+            </div>
+        </div>
+        <div class="quote-block" style="max-width:700px; margin:40px auto 0;">
+            <p>We follow up with warranty information and any general care information for the newly installed project. And we try to follow up six months after the fact to make sure that everything is still good and looking the way that it's supposed to.</p>
+            <div class="attribution">&mdash; Nathan Stockman, President</div>
+        </div>
+    </div>
+</section>
+
+<!-- PITTSBURGH EXPERTISE -->
+<section>
+    <div class="container">
+        <div class="two-col">
+            <div>
+                <h2 style="font-size:28px; color:var(--green-dark); margin-bottom:20px;">Why Hardscaping in Pittsburgh Requires Local Expertise</h2>
+                <p style="font-size:15px; color:var(--medium-gray); margin-bottom:20px;">Pittsburgh's terrain and climate create challenges that set this market apart. With the winters, there's a lot of freeze and thaw, so making sure that the base is done properly is super important. Here's what our team accounts for on every project:</p>
+                <ul class="expertise-list">
+                    <li><strong>Freeze-Thaw Cycles</strong> &mdash; The climate makes it different than other areas. The compaction of the base is the first step to be done properly to prevent shifting and cracking through Pittsburgh winters.</li>
+                    <li><strong>Hilly Terrain</strong> &mdash; You have a lot of hills, a lot of things to combat, even when it comes to drainage. Making sure there's a plan for where the water goes when it's running down a hill.</li>
+                    <li><strong>Drainage Management</strong> &mdash; Even if you're building a retaining wall at the base of a hill, where's that water going? Water is the enemy to everything on the hardscaping side.</li>
+                    <li><strong>Township Code Compliance</strong> &mdash; Certain townships want to see drainage plans. It's really township dependent in the area we service. Our team handles the full permitting process.</li>
+                </ul>
+            </div>
+            <div>
+                <div class="intro-image-placeholder" style="height:280px;">
+                    [Photo: Pittsburgh hillside<br>hardscaping project<br>with drainage detail]
+                </div>
+                <div class="quote-block" style="margin-top:20px;">
+                    <p>The drainage has to be done properly, and you have to know your terrain to know how tall you need walls to be, or the pitch for the patio away from a house or away from the bottom of a hill.</p>
+                    <div class="attribution">&mdash; Nathan Stockman, President</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- COMMON MISTAKES -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Common Hardscaping Mistakes to Avoid</h2>
+            <div class="accent-line"></div>
+            <p>A lot of times we get called back for repairs from someone that's gotten a wall built by another contractor or by themselves. Here are the biggest issues we see.</p>
+        </div>
+        <div class="mistakes-grid">
+            <div class="mistake-card">
+                <h4>Improper Base Compaction</h4>
+                <p>A lot of homeowners that want to do things themselves don't understand what compaction entails. They think that if it's just level, and they set block on top of it, it's going to stay. Then over time, gravity does its thing, and you start to get those waves.</p>
+            </div>
+            <div class="mistake-card">
+                <h4>Insufficient Excavation</h4>
+                <p>You have to have gravel and drainage set back a certain number of feet. A lot of times when walls push over and start to fall forward, it's because behind them has not been excavated properly. They try to skimp on that gravel, and then the wall eventually fails.</p>
+            </div>
+            <div class="mistake-card">
+                <h4>Missing Geo Grid</h4>
+                <p>Geo grid is like a fabric that locks in behind the wall &mdash; you put it in between the blocks, and then it goes into the hillside, covered in layers with gravel to interlock everything in place. That's necessary over four feet, and requires a permit from an engineer.</p>
+            </div>
+            <div class="mistake-card">
+                <h4>Poor Drainage Planning</h4>
+                <p>Making sure the drainage behind the wall is done properly is critical. You need rock and gravel behind the wall &mdash; it should filter down through almost like a French drain. Without it, water gets into areas where it's not supposed to be.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ROI SECTION -->
+<section class="roi-section">
+    <div class="container">
+        <div class="section-header">
+            <h2>The Return on Investment of Professional Hardscaping</h2>
+            <div class="accent-line"></div>
+        </div>
+        <div class="roi-content">
+            <div class="roi-text">
+                <p>Right now, the best ROI is going to be on outdoor living spaces. An outdoor living space provides people an opportunity to make memories with their family, friends, have people over and entertain and enjoy a space outside of your home that really makes sense to invest in, because you're going to get that money back if you turn around and sell your home.</p>
+            </div>
+            <div class="roi-quote-box">
+                <blockquote>&ldquo;Investing in a patio just increases your home's value. It's like adding another bedroom to your house &mdash; it's just another space that you can enjoy in your home.&rdquo;</blockquote>
+                <div class="attribution">&mdash; Nathan Stockman, President</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MAINTENANCE -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>How Long Does Hardscaping Last &amp; How to Maintain It</h2>
+            <div class="accent-line"></div>
+            <p>If they're installed properly, retaining walls and patios should last 25 to 30 years if they're being taken care of properly.</p>
+        </div>
+        <div class="maintenance-items">
+            <div class="maintenance-item">
+                <div class="maintenance-icon">&#9737;</div>
+                <h4>Resealing</h4>
+                <p>Every few years, you might need to reseal your patio to protect it from the elements. You can seal retaining walls too, just to protect them from being outside 24/7/365. We offer this service to our clients.</p>
+            </div>
+            <div class="maintenance-item">
+                <div class="maintenance-icon">&#9881;</div>
+                <h4>Joint Re-Sanding</h4>
+                <p>You sweep in a poly sand &mdash; an interlocking sand in between the joints of pavers. Sometimes that wears away over time, so power washing it out, putting new sand in, and resealing maintains the integrity of the material.</p>
+            </div>
+            <div class="maintenance-item">
+                <div class="maintenance-icon">&#9748;</div>
+                <h4>Drain Checks</h4>
+                <p>Make sure your drains are not clogging and you're still getting drainage during rain. If you have water coming out of a wall drain, you're going to want to look at what's going on, because it should filter down &mdash; you shouldn't see it streaming out.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHEN TO PLAN -->
+<section>
+    <div class="container">
+        <div class="two-col">
+            <div>
+                <h2 style="font-size:28px; color:var(--green-dark); margin-bottom:20px;">When to Start Planning Your Hardscaping Project</h2>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">We always try to get people to make decisions pretty early on in the year, just because of the time it takes. It's very seasonal here in Pittsburgh &mdash; you're not sitting out on your patio in December like you might in Florida. If you want to maximize your ROI that year, you're going to want to reach out and get booked early in the spring.</p>
+                <p style="font-size:15px; color:var(--dark-gray); margin-bottom:15px;">We also look at things in the wintertime for the people that want to be proactive and be prepared. We have a little bit more flexibility in the winter &mdash; we're looking to build backlog in our schedule, start having things lined up so that when we get to spring, we hit the ground running. If we have times in the winter where the weather is more mild and it's not snowing, we can get out there and do things as long as the ground's not frozen.</p>
+                <p style="font-size:15px; color:var(--dark-gray);">Whether you're ready to start now or planning ahead for next season, reaching out early gives you the best selection of materials, scheduling priority, and time to get your design exactly right.</p>
+            </div>
+            <div class="intro-image-placeholder" style="height:400px;">
+                [Photo: Seasonal project<br>or before/after]
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Stockman Lawnscape</h2>
+            <div class="accent-line"></div>
+            <p>Since 1995, Pittsburgh's trusted hardscape installer. Family-owned, committed to communication, and built on doing what many contractors don't.</p>
+        </div>
+        <div style="display:grid; grid-template-columns: repeat(4, 1fr); gap:20px;">
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9733;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">ICPI &amp; NCMA Certified</h4>
+            </div>
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9734;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">NDS Drainage Certified</h4>
+            </div>
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9830;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">3D Design Renderings</h4>
+            </div>
+            <div style="text-align:center; padding:20px;">
+                <div style="font-size:36px; margin-bottom:10px;">&#9825;</div>
+                <h4 style="font-size:14px; color:var(--green-dark);">Family-Owned Since 1995</h4>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section>
+    <div class="container">
+        <div class="section-header">
+            <h2>FAQs About Hardscaping in Pittsburgh</h2>
+            <div class="accent-line"></div>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item">
+                <h3>How Long Does a Hardscaping Project Take?</h3>
+                <p>Depending on the size of the project, timelines can vary. A standard paver patio can typically be installed in under two weeks, while larger outdoor living spaces or retaining wall projects may take 30 days or more. We can still turn things around pretty quickly, and your dedicated project manager will provide a detailed timeline during the proposal phase.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What Is the Difference Between Hardscaping and Softscaping?</h3>
+                <p>The easiest way to think about it: if you touch something, is it hard or soft? Hardscape is any sort of concrete surface, retaining wall, pavers &mdash; it's more construction driven. Softscape is more plant driven &mdash; installing shrubs, trees, new sod. The plants soften up any sharp edges, corners, and hard surfaces, while hardscape gives you areas to utilize, stand on, and hold up hillsides. Our team handles both to deliver a complete, cohesive landscape.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do I Need a Permit for My Hardscaping Project?</h3>
+                <p>Certain townships want to see drainage plans &mdash; it's really township dependent in the area we service. If you're putting a patio in, you really don't need permits as long as you're not messing with too much elevation. But when doing anything over four feet with a wall, you have to have a permit from an engineer. Our team handles all permitting and coordinates with local authorities on your behalf.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What Kind of Maintenance Does Hardscaping Require?</h3>
+                <p>If they're installed properly, retaining walls and patios should last 25 to 30 years with proper care. Every few years, you might need to reseal your patio to protect it from the elements. You might need to re-sand some of the joints with poly sand &mdash; we recommend that every couple of years. Stockman Lawnscape offers maintenance services to keep your hardscape investment in top condition.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Contact Stockman Lawnscape Today!</h2>
+        <p>Ready to start your next hardscaping project? Whether you're looking at a retaining wall, a patio, an outdoor living space, or a pool surround, reach out to schedule your free consultation.</p>
+        <a href="#" class="btn-primary">Get Your Free Quote</a>
+        <span class="cta-phone">412-822-9510</span>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <h4>Stockman Lawnscape</h4>
+                <p>4540 New Texas Rd<br>Pittsburgh, PA 15239<br><br>Phone: 412-822-9510<br>Hours: Mon-Fri 7:30am - 5:00pm</p>
+            </div>
+            <div>
+                <h4>Hardscaping</h4>
+                <ul>
+                    <li><a href="#">Design &amp; Build</a></li>
+                    <li><a href="#">Retaining Walls</a></li>
+                    <li><a href="#">Paver Patios</a></li>
+                    <li><a href="#">Outdoor Living</a></li>
+                    <li><a href="#">Concrete</a></li>
+                    <li><a href="#">Pool Surrounds</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Landscaping</h4>
+                <ul>
+                    <li><a href="#">New Lawn Installation</a></li>
+                    <li><a href="#">Plant Installation</a></li>
+                    <li><a href="#">Mulch Installation</a></li>
+                    <li><a href="#">Artificial Turf</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Service Areas</h4>
+                <ul>
+                    <li><a href="#">Fox Chapel</a></li>
+                    <li><a href="#">Cranberry</a></li>
+                    <li><a href="#">Mt. Lebanon</a></li>
+                    <li><a href="#">Wexford</a></li>
+                    <li><a href="#">Murrysville</a></li>
+                    <li><a href="#">Upper St. Clair</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Stockman Lawnscape Inc. All Rights Reserved.
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
